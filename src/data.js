@@ -10,7 +10,7 @@ export const profile = {
 
 export const links = [
   { id: 'telegram', icon: 'FaTelegram', color: '#229ED9', label: { km: 'Telegram', en: 'Telegram' }, hint: { km: 'ឆាតផ្ទាល់', en: 'Chat or channel' }, url: 'https://t.me/GETsale607' },
-  { id: 'whatsapp', icon: 'FaWhatsapp', color: '#25D366', label: { km: 'WhatsApp', en: 'WhatsApp' }, hint: { km: 'ផ្ញើសារភ្លាមៗ', en: 'Message me directly' }, url: 'https://wa.me/85593800807?s=t' },
+  { id: 'whatsapp', icon: 'FaWhatsapp', color: '#25D366', label: { km: 'WhatsApp', en: 'WhatsApp' }, hint: { km: 'ផ្ញើសារភ្លាមៗ', en: 'Message me directly' }, url: 'https://wa.me/85570600607?s=t' },
   { id: 'mail', icon: 'FaMail', color: '#000000', label: { km: 'Mail', en: 'Mail' }, hint: { km: 'សារទៅកាន់អ៊ីម៊ែល', en: 'Email' }, url: 'mailto:poch.soksangvarith@get-gps.net' },
 ]
 
